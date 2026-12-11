@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Статьи — Журнал</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/articles.js" defer></script>
+</head>
+<body>
+  <main>
+    <a id="back-link" href="/articles" hidden>Все статьи</a>
+    <h1 id="page-title">Статьи</h1>
+    <a id="create-link" href="/articles/create">Новая статья</a>
+    <p id="message" role="status" hidden></p>
+    <section id="article-list" aria-label="Список статей"></section>
+    <form id="article-form" hidden>
+      <label for="title">Заголовок</label>
+      <input id="title" name="title" required maxlength="120">
+      <label for="content">Текст статьи</label>
+      <textarea id="content" name="content" rows="9" required maxlength="10000"></textarea>
+      <div>
+        <button id="submit-button" type="submit">Опубликовать</button>
+        <a href="/articles">Отмена</a>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

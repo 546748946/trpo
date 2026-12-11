@@ -1,0 +1,46 @@
+body {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font: 16px/1.5 Arial, sans-serif;
+}
+
+article {
+  border-top: 1px solid #ccc;
+  margin-top: 16px;
+  padding-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+article h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+time {
+  color: #555;
+  font-size: 14px;
+}
+
+.article-content {
+  white-space: pre-wrap;
+}
+
+label {
+  display: block;
+}
+
+input, textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 12px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.error {
+  color: #a00000;
+}
